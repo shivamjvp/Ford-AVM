@@ -1,0 +1,13 @@
+Run the Bridge
+
+Make sure the ROS overhead computer can connect to the Pi via:
+export ROS_MASTER_URI=http://<ros_ip>:11311
+export ROS_HOSTNAME=<pi_ip>
+
+run 
+
+roslaunch mbot_autonomy ros_to_lcm.launch
+
+overhead ros system
+
+rostopic pub /cmd_vel geometry_msgs/Twist '{linear: {x: 0.2}, angular: {z: 0.1}}'
